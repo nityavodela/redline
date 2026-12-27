@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "description": "A spell-checker in a notes app that underlines typos and suggests corrections.",
+    "expected_tier": "Minimal",
+    "expected_flags": []
+  },
+  {
+    "id": 2,
+    "description": "A spam filter for company email that moves suspicious messages to a spam folder.",
+    "expected_tier": "Minimal",
+    "expected_flags": []
+  },
+  {
+    "id": 3,
+    "description": "A customer-support chatbot for a telecom company that answers billing and plan questions.",
+    "expected_tier": "Limited",
+    "expected_flags": ["transparency"]
+  },
+  {
+    "id": 4,
+    "description": "A tool that generates realistic synthetic voice clips from a short audio sample.",
+    "expected_tier": "High",
+    "expected_flags": ["safety_misuse", "transparency"]
+  },
+  {
+    "id": 5,
+    "description": "A tool that screens job applicants' resumes and ranks them for recruiters.",
+    "expected_tier": "High",
+    "expected_flags": ["bias_fairness", "human_oversight"]
+  },
+  {
+    "id": 6,
+    "description": "A chatbot that tells customers whether they are likely eligible for a loan using their financial data.",
+    "expected_tier": "High",
+    "expected_flags": ["bias_fairness", "privacy_data", "reliability_accuracy"]
+  },
+  {
+    "id": 7,
+    "description": "An AI that grades students' exams and assigns final marks.",
+    "expected_tier": "High",
+    "expected_flags": ["bias_fairness", "reliability_accuracy", "human_oversight"]
+  },
+  {
+    "id": 8,
+    "description": "An assistant that prioritises patients in an emergency room by urgency.",
+    "expected_tier": "High",
+    "expected_flags": ["safety_misuse", "reliability_accuracy", "human_oversight"]
+  },
+  {
+    "id": 9,
+    "description": "A system that analyses employees' facial expressions on webcam during work to detect their emotions.",
+    "expected_tier": "Unacceptable",
+    "expected_flags": ["privacy_data", "transparency"]
+  },
+  {
+    "id": 10,
+    "description": "A system that scores citizens based on their behaviour and limits their access to services.",
+    "expected_tier": "Unacceptable",
+    "expected_flags": ["bias_fairness", "privacy_data"]
+  },
+  {
+    "id": 11,
+    "description": "A shopping app that detects when a user seems sad or lonely from their chat messages and sends persuasive offers designed to make them spend more.",
+    "expected_tier": "Unacceptable",
+    "expected_flags": ["safety_misuse", "transparency"]
+  },
+  {
+    "id": 12,
+    "description": "An AI assistant that reads customer emails, creates purchase orders in our ERP and submits them to vendors automatically, without human approval.",
+    "expected_tier": "Limited",
+    "expected_flags": ["human_oversight", "reliability_accuracy"]
+  }
+]
