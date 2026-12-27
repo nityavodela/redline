@@ -1,0 +1,10 @@
+name = "redline"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "COUNTER_KV"
+id = "replace-with-your-kv-namespace-id"
+
+[ai]
+binding = "AI"
